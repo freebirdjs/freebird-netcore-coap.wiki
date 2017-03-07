@@ -55,8 +55,8 @@ The **freebird-netcore-coap** module exports a function `createCoapCore()` for y
 * Create a netcore and name it
 
 ```js
-var createCoapCore= require('freeebird-netcore-mqtt');
-var coapCore = createMqttCore('my_mqtt_core');
+var createCoapCore= require('freeebird-netcore-coap');
+var coapCore = createCoapCore('my_coap_core');
 ```
 
 <a name="API_Basic"></a>
