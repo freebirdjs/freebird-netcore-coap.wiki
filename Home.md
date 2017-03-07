@@ -46,7 +46,7 @@ Netcore provides you with APIs summarized in the following table, please go to [
 <br />
 *************************************************  
 ### createCoapCore([name])  
-The **freebird-netcore-coap** module exports a function `createCoapCore()` for you to create a CoAP netcore with a given name (optional) and the broker settings (optional).  
+The **freebird-netcore-coap** module exports a function `createCoapCore()` for you to create a CoAP netcore with a given name (optional).  
 
 **Arguments**  
 
