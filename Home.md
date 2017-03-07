@@ -26,7 +26,7 @@ var Freebird = require('freebird'),
 // Create the freebird server and register the freeebird-netcore-coap to it
 var freebird = new Freebird([coapCore]);
 
-// start the freebird server
+// Start the freebird server
 freebird.start(function (err) {
     // Let your coap machines join the network
     freebird.net.permitJoin(180); 
