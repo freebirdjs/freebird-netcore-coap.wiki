@@ -17,16 +17,22 @@
 ********************************************
 ## 3. Basic Usage 
 
+* To use this netcore, simply register it when creating the freebird server:
+
 ```js
 var Freebird = require('freebird'),
     coapCore = require('freebird-netcore-coap')();
 
+// Create the freebird server and register the freeebird-netcore-coap to it
 var freebird = new Freebird([coapCore]);
 
 // start the freebird server
 freebird.start(function (err) {
-    freebird.net.permitJoin(180); // Let your coap machines join the network
+    // Let your coap machines join the network
+    freebird.net.permitJoin(180); 
 });
+
+// That's it!
 ```
 
 <a name="APIs"></a>
